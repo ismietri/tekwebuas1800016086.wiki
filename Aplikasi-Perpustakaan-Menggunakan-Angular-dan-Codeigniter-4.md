@@ -125,4 +125,103 @@ Kemudian atur CSS-nya
 
 ![32](https://user-images.githubusercontent.com/62318609/88603184-7c79f900-d09e-11ea-8371-6d04dc1d60d8.JPG)
 
-28. Lalu masih pada contorlle, tambahkan juga fungsi untuk mengedit
+28. Lalu masih pada controlle, tambahkan juga fungsi untuk mengedit dan menampilkan data
+
+![33](https://user-images.githubusercontent.com/62318609/88603185-7d128f80-d09e-11ea-8962-8db945229e31.JPG)
+
+29. Buka file MPerpus.php dan tambahkan fungsi untuk meng-update data.
+
+![34](https://user-images.githubusercontent.com/62318609/88603188-7e43bc80-d09e-11ea-8753-6687ac8f555a.JPG)
+
+30. Buka controller Perpus.php, kemudian tambahkan fungsi update.
+
+![35](https://user-images.githubusercontent.com/62318609/88603189-7edc5300-d09e-11ea-9e9f-8ef2d60bd42a.JPG)
+
+31. Buka file MPerpus.php dan tambahkan fungsi untuk menghapus data.
+
+![36](https://user-images.githubusercontent.com/62318609/88603193-800d8000-d09e-11ea-8c1e-b493c1101f2f.JPG)
+
+32. Buka controller Perpus.php, kemudian tambahkan fungsi delete.
+
+![37](https://user-images.githubusercontent.com/62318609/88603197-81d74380-d09e-11ea-98a7-aa01cf94538f.JPG)
+
+33. Untuk mengatur koneksi ke restapi, tambahkan module http client ke dalam app.module.ts.
+
+![39](https://user-images.githubusercontent.com/62318609/88603204-84399d80-d09e-11ea-8fdc-b8eebee3e03c.JPG)
+
+34. Buka cmd, kemudian buat api service pada angular dengan perintah berikut. Perintah ng g service api akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts.
+
+![40](https://user-images.githubusercontent.com/62318609/88603209-86036100-d09e-11ea-8702-8bb23360b244.JPG)
+
+35. Buka file api.service.ts tambahkan kodenya seperti pada gambar.
+
+![41](https://user-images.githubusercontent.com/62318609/88603210-869bf780-d09e-11ea-871a-c7f111207215.JPG)
+
+36. Buka file perpustakaan.component.ts dan tambah fungsi getData.
+
+![42](https://user-images.githubusercontent.com/62318609/88603212-87348e00-d09e-11ea-9d37-472fd512329a.JPG)
+
+37. Jalankan aplikasi angular dengan perintah ng s --o kemudian cek konsole dan pada menu network kemudian pilih perpus, gambar dibawah menunukkan bahwa permintaan data dari aplikasi Angular sudah berjalan dengan baik dan memperoleh response dari server sesuai dengan yang diharapkan.
+
+![43](https://user-images.githubusercontent.com/62318609/88603213-87cd2480-d09e-11ea-9283-c9e0fad7332a.JPG)
+
+38. Buka file perpustakaan.component.html, lalu tambahkan kode seperti pada gambar untuk menampilkan data ke laman perpustakaan.
+
+![44](https://user-images.githubusercontent.com/62318609/88603215-88fe5180-d09e-11ea-841b-50ad40c321cf.JPG)
+
+39. Buka file api.service.ts kemudian tambahkan fungsi simpan() dengan method http post untuk membuat data baru
+
+![45](https://user-images.githubusercontent.com/62318609/88603217-8996e800-d09e-11ea-98e2-3e3b48d2f812.JPG)
+
+40. Lalu buka tambah-data.component.ts, kemudian ketik kode seperti pada gambar.
+
+![46](https://user-images.githubusercontent.com/62318609/88603219-8ac81500-d09e-11ea-8a20-723031b0a38a.JPG)
+
+41. Sekarang buka tambah-data.component.html kemudian tambahkan ngModel pada MatInput dan juga onclick pada button.
+
+![47](https://user-images.githubusercontent.com/62318609/88603222-8b60ab80-d09e-11ea-8632-45e594677292.JPG)
+
+42. Buka file api.service.ts dan tambahkan fungsi ubah untuk megedit data
+
+![48](https://user-images.githubusercontent.com/62318609/88603223-8bf94200-d09e-11ea-8efc-06cb7c55e8ca.JPG)
+
+43. Menambahkan fungsi editPerpus pada file perpustakaan.component.ts untuk memunculkan dialog edit.
+
+![49](https://user-images.githubusercontent.com/62318609/88603225-8c91d880-d09e-11ea-9ed6-5d80efc5de41.JPG)
+
+44. Pada file perpustakaan.component.html tambahkan  click pada button edit seperti ini.
+
+![50](https://user-images.githubusercontent.com/62318609/88603228-8d2a6f00-d09e-11ea-9808-a7c978bb4261.JPG)
+
+45. Buka tambah-data.component.ts dan sesuaikan fungsi insert
+
+![51](https://user-images.githubusercontent.com/62318609/88603231-8ef43280-d09e-11ea-8939-c76708dce915.JPG)
+
+46. Buka file api.service.ts dan tambahkan fungsi hapus
+
+![52](https://user-images.githubusercontent.com/62318609/88603233-90bdf600-d09e-11ea-81cd-fe424ed12176.JPG)
+
+47. Buka file perpustakaan.component.ts tambahkan fungsi hapusTodo dengan parameter id
+
+![53](https://user-images.githubusercontent.com/62318609/88603235-91568c80-d09e-11ea-9c2a-2410eb73077c.JPG)
+
+48. Tambahkan onclick pada button hapus di file perpustakaan.component.html
+
+![54](https://user-images.githubusercontent.com/62318609/88603236-91ef2300-d09e-11ea-8a06-ea1bb5dac0a6.JPG)
+
+### Hasil
+
+![55](https://user-images.githubusercontent.com/62318609/88603238-9287b980-d09e-11ea-845c-7be4f11c3bad.JPG)
+
+![56](https://user-images.githubusercontent.com/62318609/88603239-93b8e680-d09e-11ea-93cb-95e5c866f6ae.JPG)
+
+![57](https://user-images.githubusercontent.com/62318609/88603241-93b8e680-d09e-11ea-96be-feb973b06fa9.JPG)
+
+![58](https://user-images.githubusercontent.com/62318609/88603242-94517d00-d09e-11ea-8376-90e77415e248.JPG)
+
+![59](https://user-images.githubusercontent.com/62318609/88603244-94ea1380-d09e-11ea-8904-ef6553c60291.JPG)
+
+![60](https://user-images.githubusercontent.com/62318609/88603245-9582aa00-d09e-11ea-8f74-2485dd5283b2.JPG)
+
+
+
